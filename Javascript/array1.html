@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var ar1=[11,1,10,0,2,5]
+        console.log(ar1)
+        ar1.push(99) //add element to the last position
+        console.log('after push',ar1)
+        var s=ar1.pop()// pop remove and return element at last position
+        console.log('after pop ',ar1,' popped element is ',s);
+        ar1.unshift(88);//add element at first position
+        console.log('after shift',ar1)
+        ar1.shift();//shift removes and returns element at first position
+        console.log('after shift ',ar1,'shifted element is ',s)
+
+
+        var k=ar1.join(",")//joins each element with delimiter and returns a string
+        console.log('after join with , sign ',ar1)
+
+        ar1.reverse()
+        console.log('elements reversed are ',ar1)
+
+        ar1.splice(2,3)// from 2nd pos it will delete 3 elements
+        ar1.splice(2,3,7)//add element
+
+        ar1.sort()
+        console.log('after sort ',ar1)
+
+
+    </script>
+</body>
+</html>
