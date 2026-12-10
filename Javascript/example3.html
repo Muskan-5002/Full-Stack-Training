@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var name = document.getElementById("id");
+        function changeImage(){
+            var cartoonImage = document.getElementById("icon01");
+            cartoonImage.src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQd5kO5jkw5E9DAUP6LM6jEgdMw5q-2lfrobkEhZ7iL7I0p90Pl9bk2pw&s=10";
+            cartoonImage.style.width = "400pt";
+            cartoonImage.style.height = "500pt";
+        }
+    </script>
+</head>
+<body>
+    <img id="icon01" src="https://skree.in/cdn/shop/files/Cutecatstickerwithpinkbow.png?v=1781255174&width=1100" alt="cartoon" style="width:400pt;height:400pt;">
+    <button onclick="changeImage()">Click Me!</button>
+</body>
+</html>
