@@ -20,10 +20,28 @@
         // var my_name=student.name
         // console.log(my_roll)
 
+        // destructuring way
+        const {roll, name, subject} = student;
+
+        console.log(name)
+        
 
         //destructuring way
        const {roll:my_roll,name:my_name,subject:my_subject}=student
         console.log(`my roll is ${my_roll}\nmy name is ${my_name} and \n my subject is ${my_subject}`)
+
+        const stud1 = {...student}
+        // destructuring with spread operator 
+
+        console.log(JSON.stringify(stud1))
+
+        // Array destructuring
+
+        var ar1 = [11,22,33,44,55]
+        [a,b,c] = ar1
+        console.log(a,'-','-',b,'-',c)
+
+
         </script>
 </body>
 </html>
