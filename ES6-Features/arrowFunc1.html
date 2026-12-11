@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function hello(){
+            document.write("hello world")
+            
+        }
+        hello()
+        hello1=()=>{
+            document.write("<br>hello fat arrow function")
+
+        }
+        hello1()
+
+        //anonymous function
+        const addition=function(a,b){
+            return a+b;
+        }
+        var res=addition(11,22);
+
+        //fat arrow function
+        res2=(a,b)=>{
+            return a+b
+        }
+        res2(2,3);
+    </script>
+</body>
+</html>
