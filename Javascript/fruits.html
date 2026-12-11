@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fruit List</title>
+
+    <style>
+        body {
+            background-color: lightyellow;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        .box {
+            border: 2px solid black;
+            width: 400px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: darkblue;
+        }
+
+        input {
+            padding: 10px;
+            border: 2px solid blue;
+            border-radius: 5px;
+        }
+
+        button {
+            padding: 10px;
+            margin: 5px;
+            border: 1px solid green;
+            background-color: lightgreen;
+            border-radius: 5px;
+        }
+
+        #mylist {
+            border: 2px solid black;
+            width: 200px;
+            margin: 20px auto;
+            padding: 20px 40px;
+            background-color: lightcyan;
+            text-align: left;
+        }
+
+        li {
+            padding: 5px;
+            color: darkgreen;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="box">
+
+        <h2>Fruit List</h2>
+
+        <input type="text" id="fruit" placeholder="Enter Fruit Name">
+
+        <br><br>
+
+        <button onclick="addFruit()">Add</button>
+        <button onclick="removeFruit()">Remove</button>
+        <button onclick="reverseFruit()">Reverse</button>
+        <button onclick="sortFruit()">Sort</button>
+
+        <h3>My Fruit List</h3>
+
+        <ol id="mylist"></ol>
+
+    </div>
+
+    <script>
+
+        function addFruit()
+        {
+            var f = document.getElementById("fruit").value;
+
+            if(f == "")
+            {
+                alert("Please Enter Fruit Name");
+            }
+            else
+            {
+                var li = document.createElement("li");
+
+                li.innerHTML = f;
+
+                document.getElementById("mylist").appendChild(li);
+
+                document.getElementById("fruit").value = "";
+            }
+        }
+
+        function removeFruit()
+        {
+            var list = document.getElementById("mylist");
+
+            if(list.lastElementChild != null)
+            {
+                list.removeChild(list.lastElementChild);
+            }
+            else
+            {
+                alert("List is Empty");
+            }
+        }
+
+        function reverseFruit()
+        {
+            var list = document.getElementById("mylist");
+            var arr = [];
+
+            for(var i = 0; i < list.children.length; i++)
+            {
+                arr[i] = list.children[i].innerHTML;
+            }
+
+            arr.reverse();
+
+            list.innerHTML = "";
+
+            for(var i = 0; i < arr.length; i++)
+            {
+                var li = document.createElement("li");
+                li.innerHTML = arr[i];
+                list.appendChild(li);
+            }
+        }
+
+        function sortFruit()
+        {
+            var list = document.getElementById("mylist");
+            var arr = [];
+
+            for(var i = 0; i < list.children.length; i++)
+            {
+                arr[i] = list.children[i].innerHTML;
+            }
+
+            arr.sort();
+
+            list.innerHTML = "";
+
+            for(var i = 0; i < arr.length; i++)
+            {
+                var li = document.createElement("li");
+                li.innerHTML = arr[i];
+                list.appendChild(li);
+            }
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const employees=[
+            {
+                "id":10001,
+                "name":"ravindra sharma",
+                "dob":"16 aug 1975"
+            },
+
+            {
+                "id":10002,
+                "name":"sneha sharma",
+                "dob":"6 aug 2006"
+            },
+
+            {
+                "id":10003,
+                "name":"amishi barnwaal",
+                "dob":"16 oct 2006"
+            },
+
+            {
+                "id":10004,
+                "name":"Kartik Sharma",
+                "dob":"25 dec 2009"
+            },
+            {
+                "id":10005,
+                "name":"Shubhika Tiwari",
+                "dob":"1 nov 2000"
+            },
+            {
+                "id":10006,
+                "name":"Rachna sharma",
+                "dob":"7 dec 1977"
+            }
+        ]
+
+        document.write("all employees "+JSON.stringify(employees))
+        document.write("<br>")
+        document.write("<br><table style='border:solid'>" )
+        for (const emp of employees){
+             document.write("<tr>")
+             document.write("<td>"+emp.id+"</td>")
+             document.write("<td>"+emp.name+"</td>")
+             document.write("<td>"+emp.dob+"</td>")
+             document.write("</tr>")
+
+
+        }
+        document.write("</table>")
+    </script>
+</body>
+</html>

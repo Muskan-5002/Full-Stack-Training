@@ -28,9 +28,16 @@
         ar1.splice(2,3)// from 2nd pos it will delete 3 elements
         ar1.splice(2,3,7)//add element
 
-        ar1.sort()
-        console.log('after sort ',ar1)
+        function num_sort(a,b){
+            return a-b;
+        }
+        ar1.sort(num_sort)
 
+        console.log('after sort',ar1)
+        var fruits = ['jackfruit','mango','apple','guava','banana']
+        console.log('unsorted ', fruits)
+
+        console.log('sorted ',fruits.sort())
 
     </script>
 </body>
