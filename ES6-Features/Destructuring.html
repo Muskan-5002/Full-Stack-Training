@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        [a,b,c]=[1,2,3]
+        console.log('a:',a)
+        console.log('b:',b)
+        console.log('c:',b)
+        const student={
+            "roll":10001,
+            "name":"jayant kumar",
+            "subject":"math"
+        }
+        // var my_roll=student.roll
+        // var my_name=student.name
+        // console.log(my_roll)
+
+
+        //destructuring way
+       const {roll:my_roll,name:my_name,subject:my_subject}=student
+        console.log(`my roll is ${my_roll}\nmy name is ${my_name} and \n my subject is ${my_subject}`)
+        </script>
+</body>
+</html>
