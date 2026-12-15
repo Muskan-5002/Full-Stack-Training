@@ -1,0 +1,7 @@
+git init
+git branch -M main
+git remote add origin https://github.com/Muskan-5002/Full-Stack-Training.git
+git add readme-git.txt
+git commit -m "first commit"
+git push -u origin main
+git branch
